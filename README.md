@@ -27,4 +27,4 @@ The source code for both projects is private.
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/d-tarikul/)
+[Portfolio](https://tarikuldev.github.io) · [LinkedIn](https://www.linkedin.com/in/d-tarikul/)
